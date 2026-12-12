@@ -188,7 +188,7 @@
   function loadSphereScript() {
     const script = document.createElement("script");
     script.async = false;
-    script.src = "sphere.js?v=20261106-user-assets-only-2";
+    script.src = "sphere.js?v=20261212-open-projects-1";
     script.onload = () => {
       document.documentElement.dataset.sphereScriptLoaded = "true";
     };
